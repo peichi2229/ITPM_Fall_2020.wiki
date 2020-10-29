@@ -1,0 +1,5 @@
+## :green_heart: Welcome to the ITPM_Fall_2020 Wiki :green_heart:
+### Pei-chi (Peggy) Chen :100:
+**This is for the course CIS 5105 IT Process Management Assignment - Create a GitHub Repo**
+
+Process Management and IT Service Management go hand in hand - ITIL states how the IT Service Management processes should be designed, while Process Management supplies the methods to implement and continually improve the processes. [cited from here](https://wiki.en.it-processmaps.com/index.php/Process_Management)
