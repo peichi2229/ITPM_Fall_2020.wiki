@@ -1,4 +1,4 @@
-## :wave: Welcome to the ITPM_Fall_2020 Wiki :eyes:
+## :purple_heart: Welcome to the ITPM_Fall_2020 Wiki :jack_o_lantern:
 ### Pei-chi (Peggy) Chen :100:
 **This is for the course CIS 5105 IT Process Management Assignment - Create a GitHub Repo**
 
